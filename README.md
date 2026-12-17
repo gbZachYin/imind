@@ -137,8 +137,11 @@ To be updated ...
 ## ✍️ Citation
 If you find this work or code useful for your research, please cite our paper. Thanks!
 ```
-@inproceedings{yinmind,
+@article{yin2026mind,
   title={$ i $ MIND: Insightful Multi-subject Invariant Neural Decoding},
   author={Yin, Zixiang and Li, Jiarui and Ding, Zhengming},
-  booktitle={The Thirty-ninth Annual Conference on Neural Information Processing Systems}
+  journal={Advances in Neural Information Processing Systems},
+  volume={38},
+  pages={148752--148794},
+  year={2026}
 }
